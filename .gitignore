@@ -1,0 +1,35 @@
+# 运行环境 / 工具
+apache-tomcat-8.5.95/
+jdk/
+ja-netfilter-all/
+logistic-eclipse/
+
+# Java
+*.class
+*.jar
+*.war
+target/
+build/
+
+# IDE
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+
+# 压缩包
+*.zip
+*.rar
+*.7z
+
+# 视频
+*.mp4
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.log
+*.tmp
